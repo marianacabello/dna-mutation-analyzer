@@ -1,0 +1,2 @@
+https://api.ncbi.nlm.nih.gov/datasets/v2/gene/id/596/download?include_annotation_type=FASTA_RNA&include_annotation_type=FASTA_PROTEIN&aux_report=PRODUCT_REPORT
+Repositorio de FASTA de gen BCL2

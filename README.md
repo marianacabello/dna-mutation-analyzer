@@ -8,6 +8,7 @@ El Analizador de Mutaciones de ADN es un proyecto desarrollado como parte de la 
 El objetivo es desarrollar una herramienta en Python que compare secuencias de ADN con una secuencia de referencia e identifique diferencias entre ellas.
 
 El primer gen seleccionado para el proyecto piloto es BRCA1.
+El segundo gen seleccionado para el proyecto piloto es BCL2.
 
 ## 2. Funcionalidades actuales
 
@@ -47,7 +48,7 @@ Desde la carpeta principal del proyecto, ejecutar el siguiente comando en la ter
 python3 scripts/variant_analyzer.py
 ```
 
-El programa solicitará una secuencia de ADN y la comparará con un fragmento de la referencia BRCA1.
+El programa solicitará una secuencia de ADN y la comparará con un fragmento de la referencia BRCA1 y BCL2.
 
 ## 6. Limitaciones actuales
 

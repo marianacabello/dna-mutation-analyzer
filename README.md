@@ -9,6 +9,8 @@ El objetivo es desarrollar una herramienta en Python que compare secuencias de A
 
 El primer gen seleccionado para el proyecto piloto es BRCA1.
 El segundo gen seleccionado para el proyecto piloto es BCL2.
+El tercer gen seleccionado para el proyecto piloto es MYc.
+
 
 ## 2. Funcionalidades actuales
 

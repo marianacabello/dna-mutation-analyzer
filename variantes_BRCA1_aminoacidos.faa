@@ -1,0 +1,10 @@
+>NP_009225.1_WT_Nterm | Homo sapiens BRCA1 protein (aa 1-89, dominio RING) | Referencia Silvestre | Farmacos_asociados: Ninguno (Funcion normal de reparacion HR)
+MDLSALRVEEVQNVINAMQKILECPICLELIKEPVSTKCDHIFCKFCMLKLLNQKKGPSQCPLCKNDITK
+RSLQESTRFSQLVEEL
+
+>NP_009225.1:p.Glu23Valfs*17 | Homo sapiens BRCA1 (185delAG / c.68_69delAG) | Proteina truncada (38 aa + Stop*) | Farmacos: Olaparib, Talazoparib, Niraparib, Rucaparib, Carboplatino, Cisplatino
+MDLSALRVEEVQNVINAMQKILVSHLSGVDQGTCLHKV*
+
+>NP_009225.1:p.Cys61Gly | Homo sapiens BRCA1 (C61G / c.181T>G, aa 1-89) | Mutacion missense en dominio RING | Farmacos: Olaparib, Talazoparib, Niraparib, Rucaparib, Carboplatino, Cisplatino
+MDLSALRVEEVQNVINAMQKILECPICLELIKEPVSTKCDHIFCKFCMLKLLNQKKGPSQGPLCKNDITK
+RSLQESTRFSQLVEEL
